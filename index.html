@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuiosqueFácil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="cabecalho" id="cabecalhoInicial">
+        <div class="logo">
+            <span>🌿</span>
+            <div>
+                <h2>QuiosqueFácil</h2>
+                <p>Gestão de quiosques</p>
+            </div>
+        </div>
+    </header>
+
+    <main id="inicio" class="tela-inicial">
+
+        <section class="boas-vindas">
+            <h1>Bem-vindo ao QuiosqueFácil!</h1>
+            <p>Um sistema simples para gerenciar quiosques, reservas e utilização.</p>
+        </section>
+
+        <section class="acessos">
+            <h2>Como deseja acessar?</h2>
+
+            <div class="cards-acesso">
+
+                <article class="card-acesso">
+                    <div class="icone">🏖️</div>
+                    <h3>Associado</h3>
+                    <p>Consulte quiosques e solicite suas reservas.</p>
+                    <button onclick="entrarComo('associado')">
+                        Acessar como associado
+                    </button>
+                </article>
+
+                <article class="card-acesso">
+                    <div class="icone">🛠️</div>
+                    <h3>Funcionário</h3>
+                    <p>Gerencie quiosques, reservas e ocupações.</p>
+                    <button onclick="entrarComo('funcionario')">
+                        Acessar como funcionário
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="informacoes">
+            <article>
+                <span>📅</span>
+                <h3>Reservas</h3>
+                <p>Organize os períodos de utilização dos quiosques.</p>
+            </article>
+
+            <article>
+                <span>🏝️</span>
+                <h3>Quiosques</h3>
+                <p>Consulte os espaços e suas capacidades.</p>
+            </article>
+
+            <article>
+                <span>📋</span>
+                <h3>Organização</h3>
+                <p>Controle solicitações e utilização dos espaços.</p>
+            </article>
+        </section>
+
+    </main>
+
+    <section id="areaSistema" class="area-sistema oculto">
+
+        <header class="topo-sistema">
+            <div class="logo">
+                <span>🌿</span>
+                <div>
+                    <h2>QuiosqueFácil</h2>
+                    <p>Gestão de quiosques</p>
+                </div>
+            </div>
+
+            <div id="perfilAtual"></div>
+        </header>
+
+        <nav class="menu-sistema">
+    <button data-pagina="dashboard" onclick="mostrarPagina('dashboard')">📊 Dashboard</button>
+    <button data-pagina="quiosques" onclick="mostrarPagina('quiosques')">🏝️ Quiosques</button>
+    <button data-pagina="reservas" onclick="mostrarPagina('reservas')">📅 Reservas</button>
+    <button data-pagina="ocupacao" onclick="mostrarPagina('ocupacao')">🔑 Ocupação</button>
+    <button data-pagina="historico" onclick="mostrarPagina('historico')">📋 Histórico</button>
+    <button class="botao-voltar" onclick="voltarInicio()">← Voltar ao início</button>
+</nav>
+
+        <main class="conteudo-sistema">
+            <div id="tituloPagina"></div>
+            <div id="conteudoPerfil"></div>
+        </main>
+
+    </section>
+
+    <footer>
+        <p>QuiosqueFácil © 2026 — Projeto acadêmico</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
